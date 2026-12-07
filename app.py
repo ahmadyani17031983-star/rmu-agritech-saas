@@ -25,7 +25,7 @@ st.set_page_config(
 try:
     MYSQL_URI = st.secrets["MYSQL_URI"]
     SUPERADMIN_USER = st.secrets.get("SUPERADMIN_USER", "superadmin")
-    SUPERADMIN_PASS = st.secrets.get("SUPERADMIN_PASS", "ahmad747admin")
+    SUPERADMIN_PASS = st.secrets.get("SUPERADMIN_PASS", "")
 except Exception:
     MYSQL_URI = os.getenv(
         "MYSQL_URI", "mysql+pymysql://root:3putratanrutedong@localhost:3306/db_rmu_cloud"
